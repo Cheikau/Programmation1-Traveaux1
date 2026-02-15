@@ -1,0 +1,1 @@
+h = int(input("Entrez l'heure h"))

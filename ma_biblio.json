@@ -1,0 +1,32 @@
+[
+    {
+        "titre": "1984",
+        "auteur": "George Orwell",
+        "annee": 1949,
+        "genre": "Science-fiction"
+    },
+    {
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exup\u00c3\u00a9ry",
+        "annee": 1943,
+        "genre": "Roman"
+    },
+    {
+        "titre": "programmmation 1",
+        "auteur": "William",
+        "annee": "2025",
+        "genre": "Informatique"
+    },
+    {
+        "titre": "salma baali",
+        "auteur": "salmaa",
+        "annee": "2025",
+        "genre": "roman"
+    },
+    {
+        "titre": "Pere riche pere pauvre",
+        "auteur": "Robert",
+        "annee": "1994",
+        "genre": "Finance"
+    }
+]
